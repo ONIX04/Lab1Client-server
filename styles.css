@@ -1,0 +1,10 @@
+body {
+    background-color: #f0f0f0;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1 {
+    color: darkred;
+    border-bottom: 2px solid darkred;
+    padding-bottom: 10px;
+}
